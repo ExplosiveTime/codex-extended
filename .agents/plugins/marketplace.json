@@ -1,0 +1,20 @@
+{
+  "name": "codex-extended-local",
+  "interface": {
+    "displayName": "Codex Extended"
+  },
+  "plugins": [
+    {
+      "name": "codex-extended-panel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-extended-panel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

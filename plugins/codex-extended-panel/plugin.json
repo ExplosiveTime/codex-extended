@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-extended-panel",
+  "version": "0.9.0",
+  "description": "Локальная панель расходов и модов текущего чата Codex.",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Codex Extended",
+        "shortDescription": "Расход токенов и моды текущего чата.",
+        "developerName": "Codex Extended",
+        "category": "Productivity",
+        "brandColor": "#235b51"
+      }
+    }
+  }
+}
