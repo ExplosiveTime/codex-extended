@@ -4,7 +4,7 @@
 
 ## Установка через Codex
 
-На Windows x64 откройте PowerShell, где доступна команда `codex`. Для новой установки выполните:
+На Windows x64 откройте PowerShell, где команды `codex` и `git` доступны через `PATH`. Для новой установки выполните:
 
 ```powershell
 codex plugin marketplace add 'https://github.com/ExplosiveTime/codex-extended.git' --ref main
@@ -12,6 +12,8 @@ codex plugin add 'codex-extended-panel@codex-extended-local'
 ```
 
 Перезапустите Codex Desktop. В локальном чате отправьте **«Открой панель Codex Extended»**. Codex запустит сервер плагина и откроет панель внутри чата.
+
+Если Git не установлен, скачайте ZIP этого репозитория через **Code → Download ZIP** и распакуйте его. В команде `codex plugin marketplace add` укажите путь к распакованной папке вместо GitHub URL и опустите `--ref main`. Затем выполните ту же команду `codex plugin add`.
 
 Если плагин уже установлен из локальной папки, сначала удалите запись о прежнем каталоге командой `codex plugin marketplace remove codex-extended-local`. Для обновления уже подключённого каталога GitHub выполните:
 
